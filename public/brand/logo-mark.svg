@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <defs>
+    <linearGradient id="lg-cap" x1="490" y1="150" x2="530" y2="460" gradientUnits="userSpaceOnUse"><stop stop-color="#6B3BE8"/><stop offset=".5" stop-color="#4B1FC4"/><stop offset="1" stop-color="#2A0E73"/></linearGradient>
+    <linearGradient id="lg-band" x1="500" y1="360" x2="500" y2="470" gradientUnits="userSpaceOnUse"><stop stop-color="#3A179B"/><stop offset="1" stop-color="#1D0B52"/></linearGradient>
+    <linearGradient id="lg-paper" x1="420" y1="390" x2="610" y2="800" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset=".55" stop-color="#F5F1FF"/><stop offset="1" stop-color="#D8CCFF"/></linearGradient>
+    <linearGradient id="lg-check" x1="608" y1="545" x2="760" y2="690" gradientUnits="userSpaceOnUse"><stop stop-color="#4B1FC4"/><stop offset="1" stop-color="#2B1080"/></linearGradient>
+    <linearGradient id="lg-pageL" x1="130" y1="700" x2="480" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#E6DEFF"/></linearGradient>
+    <linearGradient id="lg-pageR" x1="880" y1="700" x2="520" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#E2D9FF"/></linearGradient>
+    <linearGradient id="lg-cover" x1="100" y1="820" x2="850" y2="960" gradientUnits="userSpaceOnUse"><stop stop-color="#2A0F78"/><stop offset=".5" stop-color="#4B1FC4"/><stop offset="1" stop-color="#38159E"/></linearGradient>
+    <linearGradient id="lg-swoosh" x1="220" y1="930" x2="860" y2="620" gradientUnits="userSpaceOnUse"><stop stop-color="#3A16A8"/><stop offset=".45" stop-color="#C8B4FF"/><stop offset=".75" stop-color="#F3EEFF"/><stop offset="1" stop-color="#8A62F0"/></linearGradient>
+    <linearGradient id="lg-tassel" x1="770" y1="270" x2="800" y2="470" gradientUnits="userSpaceOnUse"><stop stop-color="#D9CCFF"/><stop offset=".55" stop-color="#A98BFF"/><stop offset="1" stop-color="#7B4DEB"/></linearGradient>
+    <filter id="lg-shadow" x="180" y="300" width="600" height="550" filterUnits="userSpaceOnUse"><feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#21104D" flood-opacity=".16"/></filter>
+  </defs>
+  <path d="M786 300 C 778 352 774 400 778 440" stroke="url(#lg-tassel)" stroke-width="15" stroke-linecap="round"/>
+  <path d="M286 382 C 390 350 610 350 714 382 L 726 472 C 632 430 368 430 274 472 Z" fill="url(#lg-band)"/>
+  <path d="M300 384 C 400 356 600 356 700 384" stroke="#7B55F2" stroke-width="8" stroke-linecap="round" opacity=".65"/>
+  <path d="M496 124 C 512 118 534 122 552 130 L 884 262 C 908 272 908 294 884 304 L 540 442 C 516 452 488 452 464 442 L 124 306 C 100 296 100 274 124 264 L 452 128 C 466 122 482 122 496 124 Z" fill="url(#lg-cap)"/>
+  <path d="M172 276 L 476 152 C 492 146 510 146 526 152 L 650 200" stroke="#9A78FF" stroke-width="9" stroke-linecap="round" opacity=".6"/>
+  <path d="M162 292 L 478 422 C 494 428 508 428 522 423 L 862 286" stroke="#1B0A4C" stroke-width="10" stroke-linecap="round" opacity=".45"/>
+  <circle cx="779" cy="440" r="19" fill="url(#lg-tassel)"/>
+  <path d="M762 462 C 752 498 746 528 748 548 C 766 562 796 562 812 548 C 812 522 804 490 796 462 Z" fill="url(#lg-tassel)"/>
+  <path d="M768 474 C 764 504 760 526 762 542" stroke="#F1EBFF" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+  <g transform="rotate(5 505 580)" filter="url(#lg-shadow)">
+    <rect x="300" y="360" width="416" height="440" rx="44" fill="url(#lg-paper)"/>
+    <rect x="300" y="360" width="416" height="440" rx="44" stroke="#FFFFFF" stroke-width="4"/>
+    <circle cx="368" cy="466" r="27" stroke="#4B1FC4" stroke-width="11" fill="#FFFFFF"/>
+    <rect x="422" y="451" width="172" height="30" rx="15" fill="#6750B8"/>
+    <circle cx="368" cy="548" r="27" fill="#4B1FC4"/>
+    <path d="M354 548 L 365 559 L 384 536" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="422" y="533" width="142" height="30" rx="15" fill="#6750B8"/>
+    <circle cx="368" cy="630" r="27" stroke="#4B1FC4" stroke-width="11" fill="#FFFFFF"/>
+    <rect x="422" y="615" width="146" height="30" rx="15" fill="#6750B8"/>
+    <path d="M596 588 L 640 636 L 724 542" stroke="url(#lg-check)" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M78 812 C 190 772 340 808 500 912 C 660 808 810 772 922 812 L 906 892 C 800 864 652 914 500 968 C 348 914 200 864 94 892 Z" fill="url(#lg-cover)"/>
+  <path d="M104 776 C 204 710 346 720 500 850 C 654 720 796 710 896 776 C 894 808 880 824 846 828 C 742 808 624 850 500 906 C 376 850 258 808 154 828 C 120 824 106 808 104 776 Z" fill="url(#lg-pageL)"/>
+  <path d="M500 850 C 654 720 796 710 896 776 C 894 808 880 824 846 828 C 742 808 624 850 500 906 Z" fill="url(#lg-pageR)"/>
+  <path d="M500 850 L 500 906" stroke="#B8A5EF" stroke-width="5" opacity=".8"/>
+  <path d="M130 786 C 222 742 348 748 480 840" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity=".75"/>
+  <path d="M870 786 C 778 742 652 748 520 840" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity=".75"/>
+  <path d="M118 842 C 220 812 352 842 500 936 C 648 842 780 812 882 842" stroke="#160640" stroke-width="10" opacity=".35"/>
+  <path d="M244 922 C 172 894 170 960 302 942 C 500 910 716 852 854 720 C 916 658 880 594 806 604" stroke="url(#lg-swoosh)" stroke-width="30" stroke-linecap="round"/>
+  <path d="M244 922 C 172 894 170 960 302 942 C 500 910 716 852 854 720" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".5"/></svg>

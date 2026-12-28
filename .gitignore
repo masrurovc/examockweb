@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+cache/
+
+# runtime data (sqlite bazasi va yuklangan fayllar)
+data/
+
+# environment
+.env
+.env.*
+!.env.example
+
+# logs & misc
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+/freebuff-sites-build/
+/.open-next/
+/.wrangler/
